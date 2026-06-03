@@ -1,0 +1,22 @@
+{
+  "name": "weixin-claude-bot",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "start": "node --import tsx --env-file=.env src/index.ts",
+    "login": "node --import tsx src/login.ts",
+    "config": "node --import tsx src/config.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.100.1",
+    "qrcode-terminal": "^0.12.0",
+    "weixin-ilink": "^0.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "tsx": "^4",
+    "typescript": "^5"
+  }
+}

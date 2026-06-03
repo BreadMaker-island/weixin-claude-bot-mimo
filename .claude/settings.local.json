@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(pm2 start *)",
+      "Bash(pm2 logs *)",
+      "Bash(wmic logicaldisk *)",
+      "Bash(powershell.exe *)",
+      "Bash(pip cache *)",
+      "Bash(conda clean *)",
+      "Bash(git init *)",
+      "Bash(git add *)"
+    ]
+  }
+}
